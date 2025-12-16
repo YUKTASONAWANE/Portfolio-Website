@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yukta Atul Sonawane - Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 40px;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h2 {
+            border-bottom: 3px solid #ff6b6b;
+            padding-bottom: 10px;
+            color: #ff6b6b;
+        }
+        .skills, .projects {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .skill, .project {
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            flex: 1 1 300px;
+            transition: transform 0.3s ease;
+        }
+        .skill:hover, .project:hover {
+            transform: translateY(-5px);
+        }
+        .skill:nth-child(1) { background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); }
+        .skill:nth-child(2) { background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); }
+        .skill:nth-child(3) { background: linear-gradient(135deg, #d299c2 0%, #fef9d7 100%); }
+        .project:nth-child(1) { background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); }
+        .project:nth-child(2) { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; }
+        .project:nth-child(3) { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white; }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            box-shadow: 0 -4px 8px rgba(0,0,0,0.2);
+        }
+        a {
+            color: #ff6b6b;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Yukta Atul Sonawane</h1>
+        <p>Web Developer | Designer | Creative Thinker</p>
+    </header>
+    
+    <div class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I'm Yukta Atul Sonawane, a passionate web developer with a keen interest in creating beautiful and functional websites. I love coding, designing, and bringing ideas to life through technology.</p>
+        </section>
+        
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="skill">
+                    <h3>HTML & CSS</h3>
+                    <p>Proficient in building responsive and semantic web pages.</p>
+                </div>
+                <div class="skill">
+                     <h3>C</h3>
+                    <p>Skilled in solving problems and creating something to solve it.</p>
+                </div>
+                   
+                <div class="skill">
+                    <h3>Using AI tools</h3>
+                    <p>Skill which make my work easy and time efficient.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects">
+                <div class="project">
+                    <h3>Portfolio Website</h3>
+                    <p>A personal portfolio site showcasing my work and skills.</p>
+                </div>
+                <div class="project">
+                    <h3>Tourist Guide Website</h3>
+                    <p>A responsive virtual tourist guide made for built with HTML, CSS.</p>
+                </div>
+                <div class="project">
+                    <h3>Blog Platform</h3>
+                    <p>A simple blogging website with user authentication.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email: yuktasonawane38@gmail.com</p>
+            <p>LinkedIn: <a href="#">linkedin.com/in/yuktasonawane</a></p>
+            <p>GitHub: <a href="#">github.com/yuktasonawane</a></p>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 Yukta Atul Sonawane. All rights reserved.</p>
